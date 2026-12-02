@@ -1,0 +1,7 @@
+agent-framework-core>=1.0.0
+agent-framework-openai>=1.0.0
+streamlit>=1.40.0
+python-dotenv>=1.0.1
+pydantic>=2.8.0
+requests>=2.32.0
+truststore>=0.10.0
